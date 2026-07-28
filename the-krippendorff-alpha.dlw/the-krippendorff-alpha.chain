@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1867
+slug  : the-krippendorff-alpha
+seal  : ddcb7a833d3b4a82d90a3553214b0ec52d137136b142b123632752706ec33dd4
+prev  : d2ea77cf099964a674a2c8453d2cf9751289425cdfb02783326a43d723171e97
+link  : cff4ae416df22ac9fcba0cd19fc3a59667cff412a4c42faf3764b20e4a155181
+head  : 59d320fb12b80b358c1078a985f2c9c38e80307bb8ed4bee318cd9664e66b7fd
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
